@@ -1,0 +1,30 @@
+:root { --bg-blur: 6px; --panel: rgba(0,0,0,.55); --text: #fff; --accent:#00ffd0; }
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; font-family: system-ui, Arial, sans-serif; color: var(--text); }
+.backdrop {
+  position: fixed; inset: 0;
+  background: url('background.jpg') center/cover no-repeat fixed;
+  filter: blur(var(--bg-blur)) brightness(.9);
+  transform: scale(1.03);
+}
+.panel {
+  position: relative;
+  max-width: 900px;
+  margin: 10vh auto;
+  background: var(--panel);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 16px;
+  padding: 32px 40px;
+  box-shadow: 0 20px 60px rgba(0,0,0,.6);
+}
+h1 { margin: 0 0 8px; font-weight: 800; letter-spacing: .3px; }
+.subtitle { margin: 0 0 24px; color: #cbd5e1; }
+.controls { display:flex; align-items:center; gap: 12px; margin-bottom: 12px; }
+#muteBtn {
+  border: 0; padding: 10px 14px; border-radius: 10px;
+  background: #111; color: #fff; cursor: pointer;
+  border: 1px solid rgba(255,255,255,.1);
+}
+#muteBtn:hover { background:#1b1b1b; }
+#volume { width: 220px; }
+.tips { color:#a5b4fc; border-top: 1px dashed rgba(255,255,255,.15); margin-top: 18px; padding-top: 18px; }
